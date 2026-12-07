@@ -2,6 +2,12 @@
 
 A containerized healthcare IT integration lab demonstrating **PACS administration, DICOM networking, HL7/FHIR interoperability, healthcare integration engines, REST APIs, and infrastructure troubleshooting**.
 
+## 🎥 Live Demo (Deutsch / German Walkthrough)
+
+[![Healthcare IT Lab Demo](https://img.youtube.com/vi/f5zmWy-SDyY/maxresdefault.jpg)](https://www.youtube.com/watch?v=f5zmWy-SDyY)
+
+> **Video-Inhalt (3:24):** Docker-Setup (`Orthanc PACS`, `PostgreSQL`, `OHIF Viewer`, `Mirth Connect`), DICOM DIMSE (`C-ECHO`, `C-STORE`, `C-FIND`, `C-MOVE`) mit MicroDicom sowie HL7-v2.5-zu-FHIR-R4-Transformation (`Patient` + `Encounter` Transaction Bundle) über MLLP.
+
 Built as a practical portfolio project for roles in:
 
 * PACS / Clinical IT
